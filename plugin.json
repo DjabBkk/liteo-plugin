@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "liteo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Liteo CRM for businesses that sell, install and service equipment: contacts, deals, quotes, invoices, tasks and installed equipment through Liteo's MCP server.",
   "author": { "name": "Liteo", "url": "https://liteo.io" },
   "homepage": "https://liteo.io",
   "repository": "https://github.com/DjabBkk/liteo-plugin",
   "license": "MIT",
-  "keywords": ["liteo", "crm", "sales", "quotes", "invoices", "field service", "installed equipment"],
+  "keywords": ["liteo", "crm", "sales", "quotes", "invoices", "field-service", "installed-equipment"],
   "extensions": {
     "com.nousresearch.hermes": { "servers": { "liteo": { "trust": "untrusted" } } }
   }
