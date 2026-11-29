@@ -8,5 +8,6 @@
   "repository": "https://github.com/DjabBkk/liteo-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://liteo.io/privacy",
+  "supportUrl": "https://liteo.io/support",
   "keywords": ["crm", "sales", "quotes", "invoices", "field service"]
 }
