@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "liteo": { "type": "http", "url": "https://app.liteo.io/api/mcp" }
+  }
+}
