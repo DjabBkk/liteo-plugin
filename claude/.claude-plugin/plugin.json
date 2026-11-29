@@ -3,7 +3,7 @@
   "displayName": "Liteo CRM",
   "version": "1.0.0",
   "description": "Work in Liteo, the CRM for businesses that sell, install and service equipment: contacts, deals, quotes, invoices, tasks and installed equipment, with a skill that explains Liteo's data model and safety rules.",
-  "author": { "name": "Liteo", "url": "https://liteo.io" },
+  "author": { "name": "Liteo CRM", "url": "https://liteo.io" },
   "homepage": "https://liteo.io",
   "repository": "https://github.com/DjabBkk/liteo-plugin",
   "license": "MIT",
