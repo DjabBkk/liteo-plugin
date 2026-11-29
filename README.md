@@ -12,7 +12,7 @@ This repo bundles Liteo's hosted MCP server (`https://app.liteo.io/api/mcp`) wit
 | Gemini CLI | `gemini extensions install https://github.com/DjabBkk/liteo-plugin` |
 | Antigravity | `agy plugin install https://github.com/DjabBkk/liteo-plugin` |
 | Kiro | Powers → Add Custom Power → Import power from GitHub → this repo |
-| Hermes Agent | `hermes plugins install DjabBkk/liteo-plugin --no-enable`, then `hermes plugins enable liteo` |
+| Hermes Agent | `hermes plugins install liteo` once it is in the catalog; see `hermes/README.md` |
 | Any skills-aware agent | `npx skills add DjabBkk/liteo-plugin` |
 | Claude, ChatGPT and others | Add `https://app.liteo.io/api/mcp` as a custom connector. See the [setup guide](https://liteo.io/docs/integrations/connect-your-ai-over-mcp) |
 
@@ -26,6 +26,7 @@ This repo bundles Liteo's hosted MCP server (`https://app.liteo.io/api/mcp`) wit
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI |
 | `.antigravity-plugin/plugin.json`, `mcp_config.json` | Antigravity |
 | `openai/` | The ChatGPT plugin directory package (`openai/build.sh`) |
+| `hermes/` | Hermes Agent package (signs in through a pinned `mcp-remote` bridge) |
 
 ## Privacy and support
 
