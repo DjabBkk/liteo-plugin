@@ -9,5 +9,7 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://liteo.io/privacy",
   "supportUrl": "https://liteo.io/support",
+  "documentationUrl": "https://liteo.io/docs/integrations/connect-your-ai-over-mcp",
+  "termsOfServiceUrl": "https://liteo.io/terms",
   "keywords": ["crm", "sales", "quotes", "invoices", "field service"]
 }
