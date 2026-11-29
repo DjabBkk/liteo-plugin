@@ -1,0 +1,7 @@
+{
+  "name": "liteo",
+  "version": "1.0.0",
+  "description": "Liteo CRM for businesses that sell, install and service equipment: contacts, deals, quotes, invoices, tasks and installed equipment.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": { "liteo": { "httpUrl": "https://app.liteo.io/api/mcp" } }
+}

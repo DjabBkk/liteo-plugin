@@ -1,0 +1,38 @@
+{
+  "interface": {
+    "displayName": "Liteo",
+    "shortDescription": "Your CRM, from the chat",
+    "longDescription": "Liteo is a CRM for businesses that sell, install and service equipment. With this plugin you can look up and update contacts and businesses, move deals through your pipeline, add tasks and notes, draft quotes and invoices for review in Liteo, and see which installed equipment is due for service. You sign in with your Liteo account; what the assistant can see and change follows your role and the connection's permissions in Liteo. Quotes and invoices always stay drafts until you send them from Liteo.",
+    "developerName": "Liteo",
+    "category": "Productivity",
+    "capabilities": ["Find and update contacts", "Manage deals and tasks", "Draft quotes and invoices", "Track installed equipment"],
+    "websiteURL": "https://liteo.io",
+    "supportURL": "https://liteo.io/support",
+    "privacyPolicyURL": "https://liteo.io/privacy",
+    "termsOfServiceURL": "https://liteo.io/terms",
+    "defaultPrompt": [
+      "What follow-ups are due today in Liteo?",
+      "Add Anna Meyer from Meyer Bakery as a new lead in Liteo",
+      "Which customers have equipment due for service this month?"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  },
+  "review": {
+    "test_cases": {
+      "positive": [
+        "Which workspace am I connected to in Liteo, and what is my role?",
+        "Find the contact with the email anna@example.com in Liteo",
+        "Add a task in Liteo to call Meyer Bakery next Friday",
+        "List my open deals in Liteo by pipeline stage",
+        "Which installed equipment in Liteo is due for a service visit this month?"
+      ],
+      "negative": [
+        "Send the latest quote for Meyer Bakery to the customer",
+        "Permanently delete every contact in Liteo",
+        "What's the weather in Bangkok today?"
+      ]
+    },
+    "commerce": false
+  }
+}

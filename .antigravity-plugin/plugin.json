@@ -1,0 +1,16 @@
+{
+  "name": "liteo",
+  "displayName": "Liteo",
+  "version": "1.0.0",
+  "description": "Liteo CRM for businesses that sell, install and service equipment: contacts, deals, quotes, invoices, tasks and installed equipment.",
+  "logo": "assets/logo.svg",
+  "author": { "name": "Liteo", "url": "https://liteo.io" },
+  "license": "MIT",
+  "keywords": ["crm", "sales", "quotes", "invoices"],
+  "skills": "./skills/",
+  "suggestedPrompts": [
+    "What follow-ups are due today in Liteo?",
+    "Add Anna Meyer from Meyer Bakery as a new lead in Liteo",
+    "Which customers have equipment due for service this month?"
+  ]
+}

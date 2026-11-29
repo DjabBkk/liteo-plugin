@@ -1,0 +1,14 @@
+{
+  "name": "liteo",
+  "displayName": "Liteo",
+  "version": "1.0.0",
+  "description": "Liteo CRM for businesses that sell, install and service equipment: contacts, deals, quotes, invoices, tasks and installed equipment.",
+  "author": { "name": "Liteo" },
+  "homepage": "https://liteo.io",
+  "repository": "https://github.com/DjabBkk/liteo-plugin",
+  "license": "MIT",
+  "keywords": ["crm", "sales", "quotes", "invoices", "field service"],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": { "liteo": { "url": "https://app.liteo.io/api/mcp" } }
+}
