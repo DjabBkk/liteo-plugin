@@ -14,4 +14,5 @@ cp mcp.json dist/openai/mcp.json
 cp -R skills/liteo dist/openai/skills/
 cp assets/logo.png assets/icon.png dist/openai/assets/
 (cd dist/openai && rm -f ../liteo-openai.zip && zip -qr ../liteo-openai.zip .)
+cp dist/liteo-openai.zip openai/liteo-openai.zip
 echo "dist/liteo-openai.zip"
