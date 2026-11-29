@@ -1,10 +1,13 @@
 {
   "name": "liteo",
-  "owner": { "name": "Liteo", "url": "https://liteo.io" },
+  "owner": {
+    "name": "Liteo",
+    "url": "https://liteo.io"
+  },
   "plugins": [
     {
-      "name": "liteo",
-      "source": "./",
+      "name": "liteo-crm",
+      "source": "./claude",
       "description": "Liteo CRM: contacts, deals, quotes, invoices, tasks and installed equipment through Liteo's MCP server."
     }
   ]
